@@ -1,0 +1,72 @@
+MIT License
+
+Copyright (c) 2026 Electricity Market Research Group
+
+This dataset is released for academic and research purposes only.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this dataset and associated documentation files (the "Dataset"), to use,
+copy, modify, merge, publish, distribute, and/or sell copies of the Dataset,
+and to permit persons to whom the Dataset is furnished to do so, subject to
+the following conditions:
+
+1. ACADEMIC AND RESEARCH USE ONLY
+   - The Dataset may only be used for academic research, educational purposes,
+     and non-commercial scientific studies.
+   - Commercial use, including but not limited to grid operational planning,
+     investment decisions, trading strategies, or any commercial product or
+     service development, is strictly prohibited without explicit written
+     permission from the data provider.
+
+2. DESSENSITIZED DATA
+   - All data in this Dataset has been desensitized through transformation
+     processes to protect sensitive information.
+   - Absolute values (prices, power outputs, etc.) have been modified while
+     preserving statistical properties and temporal patterns.
+   - Users shall not attempt to reverse-engineer, de-anonymize, or recover
+     the original untransformed values.
+
+3. ATTRIBUTION
+   - The above copyright notice and this permission notice shall be included
+     in all copies or substantial portions of the Dataset.
+   - Users must provide appropriate citation when using this Dataset in
+     academic publications, reports, or presentations.
+
+4. NO WARRANTY
+   - THE DATASET IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+     OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+     FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   - The data providers shall not be liable for any claim, damages, or other
+     liability arising from the use of the Dataset.
+
+5. DATA INTEGRITY
+   - Users acknowledge that the Dataset has undergone processing for
+     desensitization and may contain artifacts from these transformations.
+   - The data providers make no representations about the accuracy,
+     completeness, or suitability of the Dataset for any specific purpose.
+
+6. COMPLIANCE
+   - Users must comply with all applicable laws and regulations regarding
+     the use of electricity market data.
+   - Users are responsible for obtaining any necessary permissions or
+     approvals required by their institutions or jurisdictions.
+
+7. MODIFICATIONS
+   - The data providers reserve the right to update, modify, or discontinue
+     the Dataset at any time without notice.
+   - Modified versions of the Dataset must be clearly marked as such and
+     should not misrepresent the origin of the data.
+
+8. DERIVATIVE WORKS
+   - Derivative works based on this Dataset must include clear documentation
+     of the modifications made and should not imply endorsement by the
+     original data providers.
+   - Derivative works must also comply with the restrictions stated herein.
+
+By using this Dataset, you acknowledge that you have read this license and
+agree to be bound by its terms. If you do not agree to these terms, you may
+not use the Dataset.
+
+For questions regarding this license, please contact:
+Email: [your.email@example.com]
+GitHub: https://github.com/yourusername/electricity-dataset

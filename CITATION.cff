@@ -1,0 +1,122 @@
+# Citation Information
+
+## Preferred Citation
+
+If you use the Regional Electricity Spot Market Dataset in your research, please cite it as follows:
+
+### APA Style
+
+Electricity Market Research Group. (2026). *Regional Electricity Spot Market Dataset (2025-2026)* [Data set]. GitHub. Retrieved from https://github.com/yourusername/electricity-dataset
+
+### MLA Style
+
+Electricity Market Research Group. "Regional Electricity Spot Market Dataset (2025-2026)." *GitHub*, 2026, https://github.com/yourusername/electricity-dataset.
+
+### Chicago Style
+
+Electricity Market Research Group. 2026. "Regional Electricity Spot Market Dataset (2025-2026)." GitHub. https://github.com/yourusername/electricity-dataset.
+
+### BibTeX
+
+```bibtex
+@dataset{spot_market_2026,
+  author       = {Electricity Market Research Group},
+  title        = {Regional Electricity Spot Market Dataset (2025-2026)},
+  year         = {2026},
+  publisher    = {GitHub},
+  journal      = {GitHub repository},
+  howpublished = {\url{https://github.com/yourusername/electricity-dataset}},
+  note         = {Desensitized electricity spot market data for research purposes. 
+                  Time period: January 2025 - September 2026. 
+                  Temporal resolution: 15 minutes. 
+                  Contains nodal prices, generation forecasts and actuals, 
+                  load data, and transmission information.}
+}
+```
+
+## Alternative Citation Format
+
+For journals that require a more detailed format:
+
+```
+[1] Electricity Market Research Group, "Regional Electricity Spot Market Dataset (2025-2026)," 
+    GitHub repository, 2026. [Online]. Available: https://github.com/yourusername/electricity-dataset. 
+    [Accessed: Month Day, Year].
+    Note: Dataset has been desensitized for privacy protection. Original data from 
+    Regional Electricity Spot Market.
+```
+
+## Data Version
+
+- **Current Version:** v1.0.0
+- **Release Date:** December 14, 2026
+- **Data Period:** January 1, 2025 - September 12, 2026
+- **Records:** 55,008 observations
+- **Features:** 62 columns
+
+## Related Publications
+
+If you publish research using this dataset, please also consider citing relevant methodology papers:
+
+1. **On Electricity Price Forecasting:**
+   - Weron, R. (2014). Electricity price forecasting: A review of the state-of-the-art with a look into the future. International Journal of Forecasting, 30(4), 1030-1081.
+
+2. **On Load Forecasting:**
+   - Hippel, S., et al. (2013). Electric load forecasting by seasonal recurrent SVR with chaotic artificial bee colony algorithm. Energy Conversion and Management, 72, 106-115.
+
+3. **On Renewable Energy Integration:**
+   - Lund, H. (2011). Renewable energy strategies for sustainable development. Energy, 36(8), 4922-4934.
+
+## Data Acknowledgment Template
+
+For use in acknowledgments section of publications:
+
+```
+ACKNOWLEDGMENTS
+
+The authors thank the Electricity Market Research Group for providing the 
+Regional Electricity Spot Market Dataset (2025-2026) [1]. This dataset 
+has been desensitized for privacy protection and is used here with permission 
+for academic research purposes.
+
+[1] Electricity Market Research Group, "Regional Electricity Spot Market 
+    Dataset (2025-2026)," GitHub repository, 2026. [Online]. Available: 
+    https://github.com/yourusername/electricity-dataset
+```
+
+## Dataset DOI
+
+A Digital Object Identifier (DOI) will be assigned upon formal publication. 
+Current version does not have a DOI.
+
+**To request a DOI:**
+- Submit the dataset to Zenodo: https://zenodo.org/
+- Or contact: [your.email@example.com]
+
+## License Information
+
+This dataset is released under a custom license that permits academic and 
+research use only. See the LICENSE file for complete terms.
+
+**Key Restrictions:**
+- Academic and research use only
+- No commercial applications
+- No reverse-engineering of desensitized values
+- Attribution required
+
+## Contact for Citation Questions
+
+For questions about citing this dataset:
+- **Email:** [your.email@example.com]
+- **GitHub Issues:** [repository URL]
+- **Documentation:** See README.md and docs/ directory
+
+## Update History
+
+| Version | Date | Changes |
+|---------|------|---------|
+| v1.0.0 | 2026-12-14 | Initial release with citation information |
+
+---
+
+**Note:** Please replace `[your.email@example.com]` and `[repository URL]` with actual contact information before publishing.
