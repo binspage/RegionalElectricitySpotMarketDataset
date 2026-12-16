@@ -155,6 +155,14 @@ Table 1 compares our dataset with other publicly available electricity market da
 
 *Note: ETDataset focuses on transformer temperature; UniElecPrice provides cross-regional price data only; PJM and ENTSO-E have access restrictions.*
 
+### Dataset Overview
+
+**Figure 1** provides a comprehensive overview of the dataset, illustrating its temporal coverage, feature composition, and key characteristics.
+
+![Figure 1: Dataset Overview](figures/fig1_dataset_overview.png)
+
+**Figure 1: Dataset Overview.** (A) Temporal coverage spanning 21 months from January 2025 to September 2026. (B) Feature categories distribution across 62 total features. (C) Dataset scale showing 55,008 records with 15-minute temporal resolution. (D) Sample price time series demonstrating day-ahead and real-time nodal price patterns.
+
 ---
 
 ## Methods
@@ -195,6 +203,12 @@ The dataset originates from a regional electricity spot market operator, encompa
 - End date: September 12, 2026
 - Total records: 55,008 observations
 - Missing data handling: Forward fill followed by backward fill for continuity
+
+**Figure 3** visualizes the generation mix evolution across the dataset, showing the temporal dynamics of different energy sources.
+
+![Figure 3: Generation Mix](figures/fig3_generation_mix.png)
+
+**Figure 3: Generation Mix Over Time.** (Top) Daily average generation mix across the full 21-month period, showing wind (green), solar (yellow), hydro (blue), and thermal (red) contributions. (Bottom) Detailed weekly view (June 2025) revealing intraday and day-to-day variations in generation portfolio composition.
 
 ### Desensitization Methodology
 
@@ -355,6 +369,12 @@ The complete data processing workflow consists of six stages:
 ### Dataset Overview
 
 The regional electricity spot market dataset comprises 55,008 records with 62 features, stored in CSV format with the following structure:
+
+**Figure 2** illustrates the temporal evolution of electricity prices across the full 21-month period, with zoomed views showing intraday patterns.
+
+![Figure 2: Price Time Series](figures/fig2_price_timeseries.png)
+
+**Figure 2: Nodal Electricity Prices - Multi-Scale View.** (Top) Full 21-month record showing day-ahead (red) and real-time (blue) nodal prices. (Middle) Zoomed view of June 2025 revealing daily and intraday price patterns. (Bottom) Single day (June 15, 2025) at 15-minute resolution demonstrating the fine temporal granularity of the dataset.
 
 **File Information:**
 - **Filename:** `spot_market_data.csv`
@@ -567,6 +587,20 @@ We verified that the desensitization transformations preserve essential statisti
 - Anomaly detection algorithms perform similarly
 - Feature importance rankings preserved
 
+**Figure 6** demonstrates the statistical properties preserved in the desensitized dataset.
+
+![Figure 6: Desensitization Verification](figures/fig6_desensitization_verification.png)
+
+**Figure 6: Statistical Properties of Desensitized Data.** (Top-left) Distribution of real-time nodal prices showing preserved distribution shape. (Top-right) Correlation between day-ahead and real-time prices (r=0.98) demonstrating relationship preservation. (Bottom-left) Autocorrelation function showing temporal dependency structure maintained over 24-hour window. (Bottom-right) Rolling volatility (24-hour window) revealing price volatility patterns preserved over time.
+
+#### 4. Baseline Model Validation
+
+To demonstrate the dataset's utility for forecasting research, we trained several baseline models on the desensitized data. **Figure 7** presents the comparative results.
+
+![Figure 7: Baseline Model Performance](figures/fig7_baseline_model_performance.png)
+
+**Figure 7: Baseline Model Performance Comparison.** (Left) RMSE comparison across five models: Persistence, Linear Regression, Ridge Regression, Random Forest, and Gradient Boosting. (Right) R² scores for each model. Random Forest achieves the best performance (RMSE=1.671, R²=0.117), demonstrating that the dataset contains learnable patterns suitable for machine learning research. Linear Regression shows poor performance due to the non-linear nature of electricity price dynamics.
+
 ### Data Integrity Checks
 
 #### Completeness Validation
@@ -664,6 +698,22 @@ We verified that the desensitization transformations preserve essential statisti
 - ✗ Use for commercial decision-making
 - ✗ Claim exact accuracy for operational purposes
 - ✗ Redistribute without attribution
+
+### Feature Correlation Structure
+
+**Figure 4** presents the correlation matrix of key features, revealing important relationships for forecasting model design.
+
+![Figure 4: Correlation Heatmap](figures/fig4_correlation_heatmap.png)
+
+**Figure 4: Correlation Matrix of Key Features.** The heatmap shows Pearson correlation coefficients among the most important variables. Key observations: (1) Day-ahead and real-time prices are highly correlated (r≈0.98), making day-ahead prices a strong predictor for real-time prices. (2) Load and generation are strongly positively correlated, as expected from the power balance constraint. (3) Renewable sources (wind, solar) show moderate correlations with prices, reflecting their impact on marginal costs.
+
+### Load Characteristics
+
+**Figure 5** presents the load duration curve, a fundamental tool for understanding load patterns.
+
+![Figure 5: Load Duration Curve](figures/fig5_load_duration_curve.png)
+
+**Figure 5: Load Duration Curve.** (Left) Full-period load duration curve showing the distribution of dispatchable load across the 21-month period. (Right) Seasonal decomposition revealing distinct patterns: winter and summer show higher peak loads (heating/cooling demand), while spring and fall exhibit lower, flatter profiles.
 
 ---
 
@@ -771,19 +821,13 @@ df['renewable_penetration'] = df['renewable_output'] / df['total_generation']
 # Correlation with prices
 correlation = df[['renewable_penetration', 'real_time_node_price_cny_per_mwh']].corr()
 print(correlation)
-
-# Visualization
-import matplotlib.pyplot as plt
-
-plt.figure(figsize=(12, 6))
-plt.scatter(df['renewable_penetration'], df['real_time_node_price_cny_per_mwh'], alpha=0.5)
-plt.xlabel('Renewable Penetration')
-plt.ylabel('Real-Time Price (Desensitized)')
-plt.title('Renewable Penetration vs. Electricity Price')
-plt.tight_layout()
-plt.savefig('renewable_price_correlation.png', dpi=300)
-plt.show()
 ```
+
+**Figure 8** illustrates the relationship between renewable energy penetration and electricity prices.
+
+![Figure 8: Renewable Energy Impact on Prices](figures/fig8_renewable_energy_impact.png)
+
+**Figure 8: Renewable Energy Impact on Electricity Prices.** (Top-left) Scatter plot showing relationship between renewable penetration and real-time prices with trend line. (Top-right) Time series overlay of renewable penetration and prices for summer 2025, revealing seasonal and diurnal patterns. (Bottom-left) Box plot showing price distribution across different renewable penetration levels. (Bottom-right) Hourly average patterns showing how renewable penetration (typically higher during midday) inversely correlates with prices.
 
 ### Best Practices
 
