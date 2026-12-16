@@ -1,0 +1,4 @@
+total_records,total_features,time_resolution_minutes,points_per_day,date_start,date_end,duration_months,day_ahead_mean,day_ahead_std,day_ahead_min,day_ahead_max,real_time_mean,real_time_std,real_time_min,real_time_max,wind_mean,solar_mean,hydro_mean,thermal_mean,total_gen_mean
+55008.0,61.0,15.0,96.0,2025-01-01 00:00:00,2026-09-12 23:45:00,21.0,,,,,,,,,,,,,
+,,,,,,,53.48436105657359,1.2335107183088152,49.5,67.9866,53.5585966350349,1.9025304097423286,49.5,67.9116,,,,,
+,,,,,,,,,,,,,,,220.3697538558028,332.56476389616057,348.6389061881908,259.5143736620128,10702.229592968297

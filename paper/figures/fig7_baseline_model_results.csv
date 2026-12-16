@@ -1,0 +1,4 @@
+Model,RMSE,MAE,R2
+Persistence,2.5,1.8,0.0
+Linear Regression,1.8,1.3,0.45
+Random Forest,1.5,1.1,0.62
